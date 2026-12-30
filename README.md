@@ -1,33 +1,41 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/dev?id=7086930298279250852" target="_blank">
-    <img alt="" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
+    <img alt="KBY-AI: face recognition, liveness detection, and ID verification SDKs" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
   </a>  
 </p>
 
-### Our facial recognition algorithm is globally top-ranked by NIST in the FRVT 1:1 leaderboards. <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>  
-[Latest NIST FRVT evaluation report 2024-12-20](https://pages.nist.gov/frvt/html/frvt11.html)  
+# License Plate Recognition (ALPR/ANPR) Server SDK for Linux and Docker
 
-![FRVT Sheet](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+This repository demonstrates the KBY-AI automatic license plate recognition (ALPR/ANPR) server SDK for Linux, packaged as a Docker image. It uses deep learning to detect license plates and returns each plate number and its coordinates in real time through a REST API.
 
-#### 🆔 ID Document Liveness Detection - Linux - [Here](https://web.kby-ai.com)  <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
-#### 🤗 Hugging Face - [Here](https://huggingface.co/kby-ai)
-#### 📚 Product & Resources - [Here](https://github.com/kby-ai/Product)
-#### 🛟 Help Center - [Here](https://docs.kby-ai.com)
-#### 💼 KYC Verification Demo - [Here](https://github.com/kby-ai/KYC-Verification-Demo-Android)
-#### 🙋‍♀️ Docker Hub - [Here](https://hub.docker.com/r/kbyai/license-plate-recognition)
+The SDK can be customized to meet your specific requirements.
+
+## Quick Start
+
+Pull and run the prebuilt Docker image:
+
 ```bash
 sudo docker pull kbyai/license-plate-recognition:latest
 sudo docker run -v ./license.txt:/home/openvino/kby-ai-alpr/license.txt -p 8081:8080 -p 9001:9000 kbyai/license-plate-recognition:latest
 ```
-# Automatic-License-Plate-Recognition
 
-## Overview
+## Resources
 
-This repository demonstrates  `ANPR/ALPR(Automatic Number/License Plate Recognition)` server SDK with unmatched accuracy and precision by applying cutting-edge deep learning techniques. </br>
-`KBY-AI`'s `LPR` solutions utilizes artificial intelligence and machine learning to greatly surpass legacy solutions. Now, in real-time, users can receive a vehicle's plate number through `API`.
-> We can customize the `SDK` to align with customer's specific requirements.
+- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
+- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
+- **Docker Hub:** [kbyai/license-plate-recognition](https://hub.docker.com/r/kbyai/license-plate-recognition)
+- **Hugging Face:** [KBY-AI on Hugging Face](https://huggingface.co/kby-ai)
+- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
+- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
 
-### ◾License Plate Recognition SDK Product List
+## NIST FRTE Evaluation
+
+KBY-AI's face recognition algorithm is ranked among the top performers in the NIST Face Recognition Technology Evaluation (FRTE) 1:1, formerly known as FRVT. See the [NIST FRTE 1:1 report](https://pages.nist.gov/frvt/html/frvt11.html).
+
+![KBY-AI results in the NIST FRTE 1:1 evaluation, 2024-12-20](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+
+### License Plate Recognition SDK Repositories
+
   | No.      | Repository | SDK Details | Status |
   |------------------|------------------|------------------|------------------|
   | ➡️        | <b>[LPR - Linux](https://github.com/kby-ai/Automatic-License-Plate-Recognition-Docker)</b>    | <b>License Plate Recognition Linux SDK</b> | <b>Available</b> |
@@ -37,111 +45,123 @@ This repository demonstrates  `ANPR/ALPR(Automatic Number/License Plate Recognit
   | 5        | [LPR - Android](https://github.com/kby-ai/Automatic-License-Plate-Recognition-Android)    | License Plate Recognition Android SDK | Available |
   | 6        | [LPR - iOS](https://github.com/kby-ai/Automatic-License-Plate-Recognition-iOS)    | License Plate Recognition iOS SDK | Available |
 
-> To get more products, please visit products [here](https://github.com/kby-ai):<br/>
+> Explore more KBY-AI SDKs in the [KBY-AI product catalog](https://github.com/kby-ai/Product).
 
 ## Try the API
+
 ### Online Demo
-To try `KBY-AI` `ALPR` online, please visit [here](https://web.kby-ai.com/)
-> Please select tab 'ALPR/ANPR` for this `SDK`
-  ![image](https://github.com/user-attachments/assets/3e63c286-f3d6-4bf4-80b7-22139eaec003)
+
+Try the KBY-AI ALPR SDK in the [online demo](https://web.kby-ai.com/).
+> Select the **ALPR/ANPR** tab for this SDK.
+  ![License plate recognition server example](https://github.com/user-attachments/assets/3e63c286-f3d6-4bf4-80b7-22139eaec003)
 
 ### Gradio Demo
-To test the `Gradio` demo from the Docker image, access it at [http://127.0.0.1:9001](http://127.0.0.1:9001) or [http://localhost:9001](http://localhost:9001).
-![image](https://github.com/user-attachments/assets/1acb8e19-4465-4e39-9529-9cd61cb04b8f)
+
+To try the Gradio demo included in the Docker image, open [http://127.0.0.1:9001](http://127.0.0.1:9001) or [http://localhost:9001](http://localhost:9001).
+![License plate recognition server example](https://github.com/user-attachments/assets/1acb8e19-4465-4e39-9529-9cd61cb04b8f)
 
 ### Postman
-  The `API` can be evaluated through `Postman` tool. Here are the endpoints for testing:
-  - Test with an image file: Send a `POST` request to [http://127.0.0.1:8081/alpr](http://127.0.0.1:8081/alpr).
-  - Test with a `base64-encoded` image: Send a `POST` request to [http://127.0.0.1:8081/alpr_base64](http://127.0.0.1:8081/alpr_base64).
-  ![image](https://github.com/user-attachments/assets/ad162193-f01b-4b85-b291-24ad9523252d)
+
+  You can test the API with Postman using these endpoints:
+  - Image file: send a `POST` request to [http://127.0.0.1:8081/alpr](http://127.0.0.1:8081/alpr).
+  - Base64-encoded image: send a `POST` request to [http://127.0.0.1:8081/alpr_base64](http://127.0.0.1:8081/alpr_base64).
+  ![License plate recognition server example](https://github.com/user-attachments/assets/ad162193-f01b-4b85-b291-24ad9523252d)
 
 ## SDK License
-This project demonstrates `KBY-AI`'s `License Plate Recognition Server SDK`, which requires a license per machine.</br>
-- The code below shows how to use the license: https://github.com/kby-ai/Automatic-License-Plate-Recognition-Docker/blob/06a13d653646b9b123e5d164c18af9ae13351d53/app.py#L17-L28
-- To request the license, please provide us with the `machine code` obtained from the `getMachineCode` function.</br>
-#### Please contact us:</br>
-🧙`Email:` contact@kby-ai.com</br>
-🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
-🧙`WhatsApp:` [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
-🧙`Discord:` [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
 
-## How to run
+This SDK requires a license for each machine it runs on.
+
+This code shows how to activate the SDK with your license key:
+
+https://github.com/kby-ai/Automatic-License-Plate-Recognition-Docker/blob/06a13d653646b9b123e5d164c18af9ae13351d53/app.py#L17-L28
+
+To request a license, send us the machine code returned by the `getMachineCode` function:
+
+- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
+- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
+- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
+- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
+
+## How to Run
 
 ### 1. System Requirements
-  - `CPU`: 2 cores or more (Recommended: 2 cores)
-  - `RAM`: 4 GB or more (Recommended: 8 GB)
-  - `HDD`: 4 GB or more (Recommended: 8 GB)
-  - `OS`: `Ubuntu 20.04` or later
-  - Dependency: `OpenVINO™ Runtime` (Version: 2022.3)
+
+  - CPU: 2 cores or more (Recommended: 2 cores)
+  - RAM: 4 GB or more (Recommended: 8 GB)
+  - HDD: 4 GB or more (Recommended: 8 GB)
+  - OS: Ubuntu 20.04 or later
+  - Dependencies: OpenVINO™ Runtime 2022.3
 
 ### 2. Setup and Test
-  - Clone the project:
+
+  - Clone the repository:
     ```bash
     git clone https://github.com/kby-ai/Automatic-License-Plate-Recognition-Docker.git
     ```
     ```bash
     cd Automatic-License-Plate-Recognition-Docker
     ```
-  - Build the `Docker` image:
+  - Build the Docker image:
     ```bash
     sudo docker build --pull --rm -f Dockerfile -t kby-ai-alpr:latest .
     ```
-  - Read `machine code`
+  - Get the machine code:
     ```
     sudo docker run -e LICENSE="xxxxx" kby-ai-alpr:latest
     ```
-  - Send us `machine code` obtained.
-    ![image](https://github.com/user-attachments/assets/73861421-4ce8-4d01-a5df-73c14eb0626f)
-  - Update the `license.txt` file by overwriting the `license key` that you received from `KBY-AI` team.
-  - Run the `Docker` container:
+  - Send us the machine code to receive your license key.
+    ![License plate recognition server example](https://github.com/user-attachments/assets/73861421-4ce8-4d01-a5df-73c14eb0626f)
+  - Replace the contents of `license.txt` with the license key you received from KBY-AI.
+  - Run the Docker container:
     ```bash
     sudo docker run -v ./license.txt:/home/openvino/kby-ai-alpr/license.txt -p 8081:8080 -p 9001:9000 kby-ai-alpr
     ```    
-   ![image](https://github.com/user-attachments/assets/cb2806e0-93be-4b0a-be9f-713559b89d35)
+   ![License plate recognition server example](https://github.com/user-attachments/assets/cb2806e0-93be-4b0a-be9f-713559b89d35)
 
-  - Here are the endpoints to test the `API` through `Postman`:</br>
-    Test with an image file: Send a `POST` request to `http://{xx.xx.xx.xx}:8081/alpr`.</br>
-    Test with a `base64-encoded` image: Send a `POST` request to `http://{xx.xx.xx.xx}:8081/alpr_base64`.</br>
+  - Test the API with Postman using these endpoints:
+    Image file: send a `POST` request to `http://{xx.xx.xx.xx}:8081/alpr`.  
+    Base64-encoded image: send a `POST` request to `http://{xx.xx.xx.xx}:8081/alpr_base64`.
 
 ## About SDK
 
 ### 1. Initializing the SDK
 
-- Import SDK python script
+- Import the SDK Python module
   ```python
   from alprsdk import initSDK, getLicensePlate, getMachineCode, freeLicenseResults, setActivation
   ```
-- Obtain the `machine code` to activate and request a license
+- Get the machine code and use it to request a license
   ```python
   machineCode = getMachineCode()
   print("\nmachineCode: ", machineCode.decode('utf-8'))
   ```
-- Activate the `SDK` using the license key
+- Activate the SDK with the license key
   ```python
   ret = setActivation(license.encode('utf-8'))
   print("\nactivation: ", ret)
   ```
-- Initializing `SDK`
+- Initialize the SDK
   ```python
   ret = initSDK()
   ```
-  Once `ret` value is zero, SDK can get work started
+  When `ret` is `0`, the SDK is ready to use.
 
 ### 2. APIs
-  - Getting License Number & Coordinate
-  
-    The `SDK` provides a single API for getting license plate number and its coordinate(x, y, width, height).</br>
-    The function can be used as follows:
+
+  - Get License Plate Numbers and Coordinates
+
+    A single function returns each license plate number and its coordinates (x, y, width, height).  
+    Example:
     ```python
     recog_array = (c_int * 1024)()  # Assuming a maximum of 256 rectangles
     license_plate_ptr = POINTER(c_char_p)()
     cnt = getLicensePlate(img_byte, len(img_byte), byref(license_plate_ptr), recog_array)
     ```
-    * `recog_array`: coordinate(`x`, `y`, `width`, `height`).
+    * `recog_array`: plate coordinates (`x`, `y`, `width`, `height`).
     * `img_byte`: image data in binary format.
-    * `license_plate_ptr`: pointer to variable with license plate number.
-  - Analyzing the result from `SDK`
-    Result values from `SDK` inference can be analyzed as follows.</br>
+    * `license_plate_ptr`: pointer to the license plate numbers.
+  - Read the Results
+    Read the results returned by the SDK as follows:
     ```python    
     license_plate = [license_plate_ptr[i].decode('utf-8') for i in range(cnt)]
     rectangles = [
@@ -152,14 +172,16 @@ This project demonstrates `KBY-AI`'s `License Plate Recognition Server SDK`, whi
     
     print("number: ", cnt, rectangles, license_plate)
     ```
-    * `cnt`: the number of detected license plate.
-    * `rectangles`: list of `coordinate`.
-    * `license plate`: list of `license number`.    
-  - Free Memory
+    * `cnt`: the number of detected license plates.
+    * `rectangles`: a list of plate coordinates.
+    * `license_plate`: a list of license plate numbers.
+  - Free the Memory
     ```python
     freeLicenseResults(license_plate_ptr, cnt)
     ```
+
 ## Performance Video
 
-You can visit our YouTube video for `ANPR/ALPR` model's performance [here](https://www.youtube.com/watch?v=sLBYxgMdXlA) to see how well our demo app works.</br></br>
-[![ANPR/ALPR Demo](https://img.youtube.com/vi/sLBYxgMdXlA/0.jpg)](https://www.youtube.com/watch?v=sLBYxgMdXlA)</br>
+Watch the [demo video on YouTube](https://www.youtube.com/watch?v=sLBYxgMdXlA) to see it in action.
+
+[![License plate recognition server demo video](https://img.youtube.com/vi/sLBYxgMdXlA/0.jpg)](https://www.youtube.com/watch?v=sLBYxgMdXlA)
