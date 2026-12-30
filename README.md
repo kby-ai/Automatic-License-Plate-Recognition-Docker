@@ -49,12 +49,6 @@ KBY-AI's face recognition algorithm is ranked among the top performers in the NI
 
 ## Try the API
 
-### Online Demo
-
-Try the KBY-AI ALPR SDK in the [online demo](https://web.kby-ai.com/).
-> Select the **ALPR/ANPR** tab for this SDK.
-  ![License plate recognition server example](https://github.com/user-attachments/assets/3e63c286-f3d6-4bf4-80b7-22139eaec003)
-
 ### Gradio Demo
 
 To try the Gradio demo included in the Docker image, open [http://127.0.0.1:9001](http://127.0.0.1:9001) or [http://localhost:9001](http://localhost:9001).
